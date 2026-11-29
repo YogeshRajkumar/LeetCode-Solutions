@@ -8,11 +8,10 @@ class Solution {
             sum+=arr[r];
             while(sum>=target){
                 min=Math.min(min,r-l+1);
-                sum-=arr[l];
-                l++;
+                sum-=arr[l++];
             }
             r++;
         }
-        return (min==Integer.MAX_VALUE) ? 0:min;
+        return min==Integer.MAX_VALUE ? 0:min;
     }
 }
