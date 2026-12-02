@@ -10,10 +10,10 @@ class Solution {
         }
         StringBuilder res=new StringBuilder();
         while(n>0){
-            res.append(arr[(int)(n%16)]);
+            int i=(int)(n%16);
+            res.append(arr[i]);
             n/=16;
         }
-        res.reverse();
-        return res.toString();
+        return res.reverse().toString();
     }
 }
