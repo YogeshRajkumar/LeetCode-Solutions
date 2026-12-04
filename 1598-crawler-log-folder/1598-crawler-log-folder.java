@@ -15,5 +15,18 @@ class Solution {
             }
         }
         return depth;
+
+        // Stack<String> obj=new Stack<>();
+        // for(String i:arr){
+        //     if(i.equals("../")){
+        //         if(!obj.isEmpty()){
+        //             obj.pop();
+        //         }
+        //     }
+        //     else if(!i.equals("./")){
+        //         obj.add(i);
+        //     }
+        // }
+        // return obj.size();
     }
 }
