@@ -35,7 +35,6 @@ class Solution {
         // }
         // return count;
     }
-
     public int Fn(int n){
         return n%10 + n/10;
     }
