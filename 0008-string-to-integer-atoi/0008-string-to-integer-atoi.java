@@ -16,7 +16,7 @@ class Solution {
         }
         long res=0;
         while(i<n){
-            char ch=s.charAt(i);
+            char ch=s.charAt(i++);
             if(ch<'0' || '9'<ch){
                 break;
             }
@@ -27,7 +27,6 @@ class Solution {
             if(sign*res<Integer.MIN_VALUE){
                 return Integer.MIN_VALUE;
             }
-            i++;
         }
         return (int)(sign*res);
     }
