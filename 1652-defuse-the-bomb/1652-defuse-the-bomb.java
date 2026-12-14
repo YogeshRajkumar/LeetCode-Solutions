@@ -2,6 +2,9 @@ class Solution {
     public int[] decrypt(int[] arr, int k) {
         int n=arr.length;
         int[] res=new int[n];
+        if(k==0){
+            return res;
+        }
         for(int i=0;i<n;i++){
             int sum=0;
             if(k>0){
@@ -9,7 +12,7 @@ class Solution {
                     sum+=arr[(i+j)%n];
                 }
             }
-            else if(k<0){
+            else{
                 for(int j=1;j<=-k;j++){
                     sum+=arr[(((i-j)%n)+n)%n];//Math.floorMod(i-j,n)
                 }
