@@ -13,6 +13,7 @@ class Solution {
         list1.removeAll(obj2);
         list2.removeAll(obj1);
         return Arrays.asList(list1,list2);
+        
         // List<Integer> list1=new ArrayList<>();
         // List<Integer> list2=new ArrayList<>();
         // for(int i:obj1){
