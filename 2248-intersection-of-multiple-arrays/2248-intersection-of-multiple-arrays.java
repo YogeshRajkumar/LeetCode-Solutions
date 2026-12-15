@@ -2,12 +2,12 @@ class Solution {
     public List<Integer> intersection(int[][] arr) {
         int[] freq=new int[1001];
         for(int[] i:arr){
-            boolean[] temp=new boolean[1001];
+            // boolean[] temp=new boolean[1001];
             for(int j:i){
-                if(!temp[j]){
+                // if(!temp[j]){
                     freq[j]++;
-                    temp[j]=true;
-                }
+                    // temp[j]=true;
+                // }
             }
         }
         List<Integer> res=new ArrayList<>();
