@@ -15,10 +15,7 @@ class Solution {
                 flag=true;
             }
         }
-        if(flag){
-            count++;
-        }
-        return count;
+        return flag ? count+1:count;
 
         // Map<Character,Integer> obj=new HashMap<>();
         // for(char i:s.toCharArray()){
