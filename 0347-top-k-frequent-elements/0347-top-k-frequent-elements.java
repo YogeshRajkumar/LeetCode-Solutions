@@ -5,12 +5,12 @@ class Solution {
             obj.put(i,obj.getOrDefault(i,0)+1);
         }
         List<Map.Entry<Integer,Integer>> list=new ArrayList<>(obj.entrySet());
-        list.sort((a,b)-> b.getValue()-a.getValue());
+        list.sort((a,b) -> b.getValue() - a.getValue());
         int[] res=new int[k];
-        int i=0;
-        for(Map.Entry<Integer,Integer> x:list){
-            if(i<k){
-                res[i++]=x.getKey();
+        int x=0;
+        for(Map.Entry<Integer,Integer> i:list){
+            if(x<k){
+                res[x++]=i.getKey();
             }
             else{
                 break;
