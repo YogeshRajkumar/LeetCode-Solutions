@@ -14,6 +14,7 @@ class Solution {
         for(int i:arr){
             if(max!=i && min!=i){
                 mid=i;
+                break;
             }
         }
         return mid;
