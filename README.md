@@ -255,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2523-closest-prime-numbers-in-range](https://github.com/YogeshRajkumar/LeetCode-Solutions/tree/master/2523-closest-prime-numbers-in-range) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/YogeshRajkumar/LeetCode-Solutions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2544-alternating-digit-sum](https://github.com/YogeshRajkumar/LeetCode-Solutions/tree/master/2544-alternating-digit-sum) |
+| [2578-split-with-minimum-sum](https://github.com/YogeshRajkumar/LeetCode-Solutions/tree/master/2578-split-with-minimum-sum) |
 | [2843-count-symmetric-integers](https://github.com/YogeshRajkumar/LeetCode-Solutions/tree/master/2843-count-symmetric-integers) |
 | [2929-distribute-candies-among-children-ii](https://github.com/YogeshRajkumar/LeetCode-Solutions/tree/master/2929-distribute-candies-among-children-ii) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/YogeshRajkumar/LeetCode-Solutions/tree/master/3304-find-the-k-th-character-in-string-game-i) |
@@ -531,6 +532,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2405-optimal-partition-of-string](https://github.com/YogeshRajkumar/LeetCode-Solutions/tree/master/2405-optimal-partition-of-string) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/YogeshRajkumar/LeetCode-Solutions/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/YogeshRajkumar/LeetCode-Solutions/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
+| [2578-split-with-minimum-sum](https://github.com/YogeshRajkumar/LeetCode-Solutions/tree/master/2578-split-with-minimum-sum) |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/YogeshRajkumar/LeetCode-Solutions/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
 ## Sorting
 |  |
@@ -574,6 +576,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/YogeshRajkumar/LeetCode-Solutions/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/YogeshRajkumar/LeetCode-Solutions/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/YogeshRajkumar/LeetCode-Solutions/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
+| [2578-split-with-minimum-sum](https://github.com/YogeshRajkumar/LeetCode-Solutions/tree/master/2578-split-with-minimum-sum) |
 | [2733-neither-minimum-nor-maximum](https://github.com/YogeshRajkumar/LeetCode-Solutions/tree/master/2733-neither-minimum-nor-maximum) |
 | [4031-find-all-numbers-disappeared-in-an-array-ii](https://github.com/YogeshRajkumar/LeetCode-Solutions/tree/master/4031-find-all-numbers-disappeared-in-an-array-ii) |
 ## Stack
